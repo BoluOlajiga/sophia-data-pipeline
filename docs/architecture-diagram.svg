@@ -1,0 +1,60 @@
+<svg viewBox="0 0 1000 460" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="460" fill="#ffffff"/>
+  <text x="500" y="35" text-anchor="middle" font-size="22" font-weight="bold" fill="#1a1a1a">Sophia — Data Pipeline Architecture</text>
+
+  <!-- Sources -->
+  <rect x="30" y="90" width="150" height="70" rx="8" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="105" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">WAEC / JAMB</text>
+  <text x="105" y="136" text-anchor="middle" font-size="13" fill="#1a1a1a">Websites &amp; PDFs</text>
+
+  <!-- Scraper -->
+  <rect x="230" y="90" width="150" height="70" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="305" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">Scraper</text>
+  <text x="305" y="136" text-anchor="middle" font-size="12" fill="#1a1a1a">BeautifulSoup / Scrapy</text>
+
+  <!-- Databricks transform -->
+  <rect x="430" y="90" width="160" height="70" rx="8" fill="#fff7ed" stroke="#f97316" stroke-width="1.5"/>
+  <text x="510" y="112" text-anchor="middle" font-size="13" fill="#1a1a1a">Transform</text>
+  <text x="510" y="130" text-anchor="middle" font-size="12" fill="#1a1a1a">PySpark on Databricks</text>
+  <text x="510" y="146" text-anchor="middle" font-size="11" fill="#666">clean / dedupe / structure</text>
+
+  <!-- MongoDB storage -->
+  <rect x="650" y="90" width="150" height="70" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="725" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">MongoDB</text>
+  <text x="725" y="136" text-anchor="middle" font-size="12" fill="#1a1a1a">structured storage</text>
+
+  <!-- Arrows row 1 -->
+  <line x1="180" y1="125" x2="225" y2="125" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="380" y1="125" x2="425" y2="125" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="590" y1="125" x2="645" y2="125" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Down arrow to RAG layer -->
+  <line x1="725" y1="160" x2="725" y2="230" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- RAG layer (in progress) -->
+  <rect x="600" y="240" width="300" height="90" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="750" y="260" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a1a">RAG Layer (in progress, team)</text>
+  <text x="750" y="280" text-anchor="middle" font-size="12" fill="#1a1a1a">Embeddings + vector retrieval</text>
+  <text x="750" y="298" text-anchor="middle" font-size="12" fill="#1a1a1a">Query → relevant context</text>
+  <text x="750" y="316" text-anchor="middle" font-size="11" fill="#666">via ChatGPT / OpenAI API</text>
+
+  <!-- Down arrow to LLM -->
+  <line x1="750" y1="330" x2="750" y2="380" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- LLM / Answer -->
+  <rect x="600" y="385" width="300" height="55" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="750" y="410" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a1a">LLM Answer Layer (planned)</text>
+  <text x="750" y="427" text-anchor="middle" font-size="11" fill="#666">"What topics are in WAEC Further Maths?"</text>
+
+  <!-- Legend -->
+  <rect x="30" y="390" width="16" height="16" fill="#ecfdf5" stroke="#10b981"/>
+  <text x="52" y="403" font-size="12" fill="#333">Built &amp; working</text>
+  <rect x="30" y="415" width="16" height="16" fill="#fef2f2" stroke="#dc2626" stroke-dasharray="4,3"/>
+  <text x="52" y="428" font-size="12" fill="#333">In progress / planned</text>
+</svg>
